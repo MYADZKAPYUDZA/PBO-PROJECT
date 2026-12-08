@@ -1,19 +1,17 @@
-# Bagian 4 (Orang 4): Ringkasan dan Hasil Akhir Permainan
-
 # Modul bawaan Python untuk mengambil informasi sistem (dipakai untuk nama komputer)
 import platform
 
 
+# Fungsi menampilkan rekap skor akhir, juara permainan, dan nama perangkat
 def tampilkan_hasil_akhir(putaran, skor):
-    """Menampilkan rekap skor akhir, juara permainan, dan nama perangkat."""
     print()
     print("============================================")
     print("               HASIL PERMAINAN              ")
     print("============================================")
-    print(f"  Jumlah ronde    : {putaran}")
-    print(f"  Anda menang     : {skor['pemain']}")
-    print(f"  Komputer menang : {skor['komputer']}")
-    print(f"  Seri            : {skor['seri']}")
+    print("  Jumlah ronde    :", putaran)
+    print("  Anda menang     :", skor["pemain"])
+    print("  Komputer menang :", skor["komputer"])
+    print("  Seri            :", skor["seri"])
     print("--------------------------------------------")
 
     # Inti: juara ditentukan dengan membandingkan jumlah kemenangan.
@@ -27,5 +25,5 @@ def tampilkan_hasil_akhir(putaran, skor):
         print("  Permainan berakhir seri.")
 
     # platform.node() mengembalikan nama perangkat yang menjalankan program
-    print(f"  Nama komputer   : {platform.node()}")
+    print("  Nama komputer   :", platform.node())
     print("============================================")
