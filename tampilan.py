@@ -18,4 +18,4 @@ def tampilkan_hasil_ronde(pemain, komputer, hasil, skor, nama_pilihan, pesan_has
         print(f"  Anda          : {nama_pilihan[pemain]}")
         print(f"  Komputer      : {nama_pilihan[komputer]}")
         print(f"  Hasil         : {pesan_hasil[hasil]}")
-        print(f"  Skor          : Anda {skor['pemain']} - {skor['komputer']} Komputer (seri {skor['seri']}")
+        print(f"  Skor          : Anda {skor['pemain']} - {skor['komputer']} Komputer (seri {skor['seri']})")
