@@ -1,5 +1,5 @@
 total_ronde = 5
-nama_ronde = {
+nama_pilihan = {
   1: "Gunting",
   2: "Batu",
   3: "Kertas",
