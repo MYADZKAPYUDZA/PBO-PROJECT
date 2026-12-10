@@ -18,10 +18,7 @@ def pilihan_komputer():
 def tentukan_pemenang(pemain, komputer):
     if pemain == komputer:
         return "seri"
-    if (
-        (pemain == 1 and komputer == 3)
-       or (pemain == 2 and komputer == 1)
-       or (pemain == 3 and komputer ==2)
-    ):
+    elif (pemain == 1 and komputer == 3) or (pemain == 2 and komputer == 1) or (pemain == 3 and komputer ==2):
         return "pemain"
-    return "komputer"
+    else:
+        return "komputer"
