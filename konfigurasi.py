@@ -1,4 +1,4 @@
-totak_ronde = 5
+total_ronde = 5
 nama_ronde = {
   1: "Gunting",
   2: "Batu",
